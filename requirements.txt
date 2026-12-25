@@ -1,3 +1,13 @@
--r ../requirements.txt
+certifi==2026.11.20
+cloudscraper==1.2.71
+dnspython==2.9.2
+icmplib==3.0.4
+impacket==0.13.1
+psutil==7.2.2
+pyasn1==0.6.5
+PyJWT==2.15.1
+pyroxy @ git+https://github.com/MatrixTM/PyRoxy.git@ea0f88dbc0573292ba5672124f69e4e7a31b544d
+requests==2.34.2
+yarl==1.25.1
 dnspython==2.9.2
 flask==3.1.3
