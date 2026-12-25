@@ -17,7 +17,7 @@ const getArg = (flag: string) => {
     return idx !== -1 && args[idx + 1] ? args[idx + 1] : null;
 };
 
-const HOST = getArg('--host') || process.env.WEB_HOST || process.env.HOST || '127.0.0.1';
+const HOST = getArg('--host') || process.env.WEB_HOST || process.env.HOST || '0.0.0.0';
 const PORT = parseInt(getArg('--port') || process.env.WEB_PORT || process.env.PORT || '5000', 10);
 
 const BASE_DIR = path.resolve(__dirname, '..', '..');
